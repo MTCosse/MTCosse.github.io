@@ -509,7 +509,7 @@ Nieuwe banden gemonteerd en professioneel uitgebalanceerd.
 
 <form action="https://formsubmit.co/levicosijns@gmail.com" method="POST">
 
-    <input type="hidden" name="_next" value="https://mtcosse.be/bedankt.html">
+    <input type="hidden" name="_next" value="https://MTCossethankyoupage.github.io">
 
     <!-- FormSubmit instellingen -->
     <input type="hidden" name="_subject" value="Nieuwe afspraakaanvraag via MT Cosse">
