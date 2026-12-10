@@ -507,7 +507,7 @@ Nieuwe banden gemonteerd en professioneel uitgebalanceerd.
 
 <h2 class="section-title">Maak een Afspraak</h2>
 
-<form action="https://formsubmit.co/Mtcosse@gmail.com" method="POST">
+<form action="https://formsubmit.co/levicosijns@gmail.com" method="POST">
 
     <input type="hidden" name="_next" value="https://mtcosse.be/bedankt.html">
 
