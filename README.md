@@ -1,6 +1,3 @@
-# MTCosse.github.io
-
-<!DOCTYPE html>
 <html lang="nl">
 <head>
 <meta charset="UTF-8">
@@ -510,6 +507,78 @@ Nieuwe banden gemonteerd en professioneel uitgebalanceerd.
 
 <h2 class="section-title">Maak een Afspraak</h2>
 
+<form action="https://formsubmit.co/Mtcosse@gmail.com" method="POST">
+
+    <input type="hidden" name="_next" value="https://mtcosse.be/bedankt.html">
+
+    <!-- FormSubmit instellingen -->
+    <input type="hidden" name="_subject" value="Nieuwe afspraakaanvraag via MT Cosse">
+    <input type="hidden" name="_next" value="bedankt.html">
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="text" name="_honey" style="display:none">
+
+    <!-- Gegevens klant -->
+    <input
+        type="text"
+        name="naam"
+        placeholder="Naam"
+        required
+    >
+
+    <input
+        type="email"
+        name="email"
+        placeholder="E-mailadres"
+        required
+    >
+
+    <input
+        type="tel"
+        name="telefoon"
+        placeholder="Telefoonnummer"
+        required
+    >
+
+    <input
+        type="text"
+        name="motor"
+        placeholder="Merk en model motor"
+        required
+    >
+
+    <!-- Dienst -->
+    <select name="dienst" required>
+        <option value="">Kies een dienst</option>
+        <option value="Onderhoud">Onderhoud</option>
+        <option value="Herstelling">Herstelling</option>
+        <option value="Bandenservice">Bandenservice</option>
+        <option value="Diagnose">Diagnose</option>
+        <option value="Andere vraag">Andere vraag</option>
+    </select>
+
+    <!-- Gewenste datum -->
+    <input
+        type="date"
+        name="datum"
+        required
+    >
+
+    <!-- Omschrijving -->
+    <textarea
+        name="bericht"
+        rows="5"
+        placeholder="Omschrijf kort je vraag of probleem"
+    ></textarea>
+
+    <button type="submit">
+        Afspraak aanvragen
+    </button>
+
+</form>
+
+
+
 
 <form onsubmit="window.location.href='bedankt.html'; return false;">
 
@@ -526,6 +595,7 @@ Nieuwe banden gemonteerd en professioneel uitgebalanceerd.
     </button>
 
 </form>
+
 </div>
 
 </section>
