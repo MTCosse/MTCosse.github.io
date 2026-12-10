@@ -577,25 +577,6 @@ Nieuwe banden gemonteerd en professioneel uitgebalanceerd.
 
 </form>
 
-
-
-
-<form onsubmit="window.location.href='bedankt.html'; return false;">
-
-    <input type="hidden" name="_next" value="https://mtcosse.be/bedankt.html">
-
-    <input type="text" name="naam" placeholder="Naam" required>
-
-    <input type="email" name="email" placeholder="E-mailadres" required>
-
-    <input type="tel" name="telefoon" placeholder="Telefoonnummer" required>
-
-    <button type="submit">
-        Afspraak aanvragen
-    </button>
-
-</form>
-
 </div>
 
 </section>
